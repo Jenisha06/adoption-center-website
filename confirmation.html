@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Adoption Confirmation</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fef9f4;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .confirmation-box {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    h1 {
+      color: #ff6f61;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      color: #5f2b26;
+      margin: 10px 0;
+    }
+
+    .fact {
+      font-style: italic;
+      color: #2b0806;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="confirmation-box">
+    <h1>Adoption Confirmed!</h1>
+    <p><strong>Pet Name:</strong> <span id="petName"></span></p>
+    <p><strong>Applicant Name:</strong> <span id="applicantName"></span></p>
+    <p><strong>Adoption Request #:</strong> <span id="requestNumber"></span></p>
+    <p class="fact" id="funFact"></p>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.getElementById("petName").textContent =
+        sessionStorage.getItem("petName") || "Unknown Pet";
+      document.getElementById("applicantName").textContent =
+        sessionStorage.getItem("applicantName") || "Unknown Applicant";
+      document.getElementById("requestNumber").textContent =
+        sessionStorage.getItem("requestNumber") || "N/A";
+      document.getElementById("funFact").textContent =
+        "Fun Fact: " + (sessionStorage.getItem("funFact") || "Animals are amazing!");
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Adoption App</title>
+    <style>
+
+        body{
+            font-family: sans-serif;
+        }
+        header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: #f8f9fa;
+ 
+  
+}
+
+header img {
+  height: 50px;
+}
+
+header a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+ 
+}
+
+header a:hover {
+  color: #e6db0e;
+}
+main {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+main h1 {
+  position: absolute;
+  top: 40%;
+  left: 5%;
+  color: white;
+  font-size: 3rem;
+  font-weight: bold;
+  max-width: 600px;
+  line-height: 1.2;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+main button {
+  position: absolute;
+  top: 65%;
+  left: 5%;
+   padding: 12px 24px;
+ font-size: 20px;
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+
+main button:hover {
+  background-color: #ed8177;
+}
+
+
+
+#gallery {
+  padding: 60px 30px;
+  background-color: #fff;
+  text-align: center;
+}
+
+#gallery h1 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.pets-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start; 
+  gap: 20px;
+  padding: 20px;
+}
+
+.pets {
+    position: relative;
+  width: 290px;
+  height: 290px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  flex: 0 0 auto;
+}
+
+.pets img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.pet-info {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  color: white;
+  text-align: center;
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+.more-details{
+    height: 30px;
+    border-radius: 20px;
+    border-color:#ed8177;
+    color: #333;
+   font-weight: bolder;
+}
+
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="logo" id="">
+        <a>Find a pet</a>
+        <a>How it works</a>
+        <a>Adopt</a>
+        <a>About us</a>
+        <a>Donate</a>
+    </header>
+    <main>
+        <img src="mainImage.jpg">
+        <h1>Explore our adorable companions</h1>
+        <button id="adopt-btn">Adopt now</button>
+    </main>
+
+
+ <div id="gallery">
+    <center>
+  <h1 style="color: #ed8177; font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;background-color: #f5f3cf;">Get Your Family A New Member</h1>
+  </center>
+  <div class="pets-container">
+    <div class="pets"><img src="pet1.jpg" alt="Pet 1">
+         <div class="pet-info">
+      <h3>Google</h3>
+      <p>Dog</p>
+      <button class="more-details" onclick="window.location.href='viewDetails1.html'">view more details </button>
+    </div>
+    </div>
+    <div class="pets"><img src="pet2.jpg" alt="Pet 2">
+     <div class="pet-info">
+      <h3>Mittens</h3>
+      <p>Cat</p>
+      <button class="more-details" onclick="window.location.href='viewDetails2.html'">view more details</button>
+    </div>
+    </div>
+    <div class="pets"><img src="pet3.jpg" alt="Pet 3">
+     <div class="pet-info">
+      <h3>Bella</h3>
+      <p>Dog</p>
+     <button class="more-details" onclick="window.location.href='viewDetails3.html'">view more details</button>
+    </div>
+    </div>
+    <div class="pets"><img src="pet4.jpg" alt="Pet 4">
+         <div class="pet-info">
+      <h3>Pogo</h3>
+      <p>Cat</p>
+      <button class="more-details" onclick="window.location.href='viewDetails4.html'">view more details</button>
+    </div>
+    </div>
+    <div class="pets"><img src="pet5.jpg" alt="Pet 5">
+     <div class="pet-info">
+      <h3>Zuzu</h3>
+      <p>Cat</p>
+      <button class="more-details"   onclick="window.location.href='viewDetails5.html'">view more details</button>
+    </div>
+    </div>
+    <div class="pets"><img src="pet6.jpg" alt="Pet 6">
+     <div class="pet-info">
+      <h3>Sunny</h3>
+      <p>Dog</p>
+      <button class="more-details"   onclick="window.location.href='viewDetails6.html'">view more details</button>
+    </div>
+    </div>
+    <div class="pets"><img src="pet7.jpg" alt="Pet 7">
+     <div class="pet-info">
+      <h3>Bliss</h3>
+      <p>Dog</p>
+    <button class="more-details"  onclick="window.location.href='viewDetails7.html'">view more details</button>
+    </div>
+    </div>
+    <div class="pets"><img src="pet8.jpg" alt="Pet 8">
+     <div class="pet-info">
+      <h3>Sol</h3>
+      <p>Dog</p>
+     <button class="more-details"  onclick="window.location.href='viewDetails8.html'">view more details</button>
+    </div>
+    </div>
+    <div class="pets"><img src="pet9.jpg" alt="Pet 9">
+     <div class="pet-info">
+      <h3>Bubbles</h3>
+      <p>Dog</p>
+     <button class="more-details"  onclick="window.location.href='viewDetails9.html'">view more details</button>
+    </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

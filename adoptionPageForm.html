@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adoption Form</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fef9f4;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff6f61;
+      margin-bottom: 30px;
+    }
+
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      max-width: 500px;
+      margin: auto;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #5f2b26;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    button[type="submit"] {
+      background-color: #ff6f61;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 40px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Adoption Form</h1>
+  <div style="max-width: 500px; margin: auto;">
+    <form id="adoptForm">
+      <label for="name">Name:</label>
+      <input id="name" type="text" placeholder="Enter your name" required />
+
+      <label for="email">Email:</label>
+      <input id="email" type="email" placeholder="Enter your email" required />
+
+      <label for="pet">Pet Name:</label>
+      <input id="pet" type="text" placeholder="Enter pet's name" required />
+
+      <label for="reason">Why do you want to adopt?</label>
+      <textarea id="reason" rows="5" cols="40" placeholder="Reason for adoption" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.getElementById("adoptForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const pet = document.getElementById("pet").value;
+
+        sessionStorage.setItem("applicantName", name);
+        sessionStorage.setItem("petName", pet);
+
+        const requestNumber = "ADP-" + Math.floor(1000 + Math.random() * 9000);
+        sessionStorage.setItem("requestNumber", requestNumber);
+
+        const facts = [
+          "Dogs can learn over 1000 words and gestures.",
+          "Cats have five toes on their front paws, but only four on the back.",
+          "Dogs dream just like humans—you might see their paws twitching during REM sleep.",
+          "Cats sleep 13 to 16 hours a day—they're professional nappers!",
+          "A cat can jump up to six times its height—that's Olympic-level leaping."
+        ];
+        const randomFact = facts[Math.floor(Math.random() * facts.length)];
+        sessionStorage.setItem("funFact", randomFact);
+
+        window.location.href = "confirmation.html";
+      });
+    });
+  </script>
+</body>
+</html>

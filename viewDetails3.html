@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          body{
+            font-family: sans-serif;
+        }
+        header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: #f8f9fa;
+ 
+  
+}
+
+header img {
+  height: 50px;
+}
+
+header a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+ 
+}
+
+header a:hover {
+  color: #e6db0e;
+}
+
+
+
+   .pet-details {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 30px;
+     
+    }
+    .pet-details img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .pet-details h2 {
+      margin-top: 10px;
+    }
+    .adopt-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #ff6b6b;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+    #pic{
+        height:440px;
+        width:400px
+    }
+    </style>
+</head>
+<body>
+     <header>
+        <img src="logo.png" alt="logo" id="">
+        <a>Find a pet</a>
+        <a>How it works</a>
+        <a>Adopt</a>
+        <a>About us</a>
+        <a>Donate</a>
+    </header>
+    <div>
+
+    </div>
+
+    <div class="pet-details">
+    <img id="pic" src="pet3.jpg" alt="Mittens the cat">
+    <h2>Bella</h2>
+    <p><strong>Age:</strong>6 years</p>
+    <p><strong>Breed:</strong>English Cocker Spaniel</p>
+    <p><strong>Fun Fact:</strong>Cocker Spaniels were once called “Merry Spaniels” because of their constantly wagging tails and cheerful personalities!</p>
+    <button class="adopt-btn"   onclick="window.location.href='adoptionPageForm.html'">
+Adopt me 
+    </button>
+  </div>
+</body>
+</html>
